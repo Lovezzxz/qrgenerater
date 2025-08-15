@@ -1,0 +1,138 @@
+/* --- Cinematic Cyberpunk CSS --- */
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #0f0f0f 0%, #000000 100%);
+  color: #00ffe0;
+  font-family: 'Share Tech Mono', monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.terminal {
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid #00ffe0;
+  box-shadow: 0 0 30px #00ffe0;
+  padding: 24px;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  animation: pulseBorder 2s infinite alternate;
+}
+
+@keyframes pulseBorder {
+  from { box-shadow: 0 0 20px #00ffe0; }
+  to { box-shadow: 0 0 40px #00ffe0; }
+}
+
+.header {
+  font-size: 1.4em;
+  margin-bottom: 16px;
+  text-align: center;
+  border-bottom: 2px dashed #00ffe0;
+  padding-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input[type="text"] {
+  background: rgba(0, 0, 0, 0.6);
+  color: #00ffe0;
+  border: 1px solid #00ffe0;
+  padding: 12px;
+  width: 100%;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #ff00c8;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #00ffe0, #ff00c8);
+  color: black;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 24px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px #00ffe0;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#qrGrid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-top: 20px;
+}
+
+.qr-item {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ff00c8;
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+  width: 100%;
+  max-width: 320px;
+  backdrop-filter: blur(4px);
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.qr-label {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  color: #ff00c8;
+  font-weight: bold;
+  text-shadow: 0 0 5px #ff00c8;
+}
+
+canvas {
+  border: 2px solid #ff00c8;
+  margin-bottom: 10px;
+  box-shadow: 0 0 10px #ff00c8;
+}
+
+.save-btn {
+  background: #ff00c8;
+  color: black;
+  border: none;
+  padding: 8px 16px;
+  font-size: 0.9em;
+  cursor: pointer;
+  border-radius: 4px;
+  box-shadow: 0 0 6px #ff00c8;
+  transition: background 0.3s;
+}
+
+.save-btn:hover {
+  background: #ff33d4;
+}
